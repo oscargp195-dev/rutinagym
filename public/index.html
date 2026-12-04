@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#1a1c2c">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+  <meta name="apple-mobile-web-app-title" content="GymQuest">
+  <title>GymQuest</title>
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="icon" href="icons/icon-192.png">
+  <link rel="apple-touch-icon" href="icons/icon-192.png">
+  <link rel="preload" href="fonts/PressStart2P.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <main id="view"><p class="loading">CARGANDO...</p></main>
+  <div id="rest" hidden></div>
+  <nav id="nav">
+    <a href="#home" data-view="home"><span data-icon="home"></span>INICIO</a>
+    <a href="#routines" data-view="routines"><span data-icon="list"></span>RUTINAS</a>
+    <a href="#history" data-view="history"><span data-icon="trophy"></span>HISTORIAL</a>
+    <a href="#settings" data-view="settings"><span data-icon="gear"></span>AJUSTES</a>
+  </nav>
+  <div id="modal" hidden></div>
+  <script src="js/sprites.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
